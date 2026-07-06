@@ -56,4 +56,4 @@ for i in range(n):
 
 print("-----------------------------------------------")
 print(f"Average Waiting Time = {avg_waiting:.2f}")
-print(f"Average Turnaround Time = {avg_turnaround:.2f}")s
+print(f"Average Turnaround Time = {avg_turnaround:.2f}")
